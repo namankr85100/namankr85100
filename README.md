@@ -10,7 +10,7 @@
 
 ## 💡 About Me
 
-- 🚀 Backend Engineer with **3+ years of experience** building scalable systems  
+- 🚀 Backend Engineer with **4+ years of experience** building scalable systems  
 - ⚡ Specialized in **Node.js, Distributed Systems & IoT Architectures**  
 - 📈 Delivered systems serving **40K+ industrial clients**  
 - 💰 Reduced infra cost by **60%** via smart architecture decisions  
